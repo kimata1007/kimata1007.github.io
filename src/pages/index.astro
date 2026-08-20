@@ -1,17 +1,21 @@
 ---
-
+import { Content as Profile } from '../content/profile.md';
+import '../styles/global.css';
 ---
 
-<html lang="en">
+<!doctype html>
+<html lang="ja">
 	<head>
 		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<meta name="description" content="Jundai Inoueのホームページ" />
+		<title>Jundai Inoue</title>
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<main>
+			<Profile />
+		</main>
 	</body>
 </html>

@@ -47,9 +47,6 @@
 
 ## ソフトウェア
 
-- [os-exec-mcp](https://github.com/kimata1007/os-exec-mcp) — OSコマンドの操作をまとめるMCPサーバー
-- [notion-ops-mcp](https://github.com/kimata1007/notion-ops-mcp) — Notion MCPの操作をまとめるMCPサーバー
-- [boids-webgpu](https://github.com/kimata1007/boids-webgpu) — WebGPUによるBoids群衆シミュレーション
 
 ## リンク
 
